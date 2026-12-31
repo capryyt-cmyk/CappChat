@@ -1,9 +1,14 @@
 {
   "expo": {
     "name": "CapChat",
-    "slug": "capchat",
+    "slug": "cappchat",
     "version": "1.0.0",
     "orientation": "portrait",
+    "extra": {
+      "eas": {
+        "projectId": "125d2caa-543b-4d31-894e-42178278af96"
+      }
+    },
     "android": {
       "package": "com.capchat.app",
       "versionCode": 1,
