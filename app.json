@@ -2,6 +2,7 @@
   "expo": {
     "name": "CapChat",
     "slug": "cappchat",
+    "owner": "xyzmes-team",
     "version": "1.0.0",
     "orientation": "portrait",
     "extra": {
