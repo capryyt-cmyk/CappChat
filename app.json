@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "CapChat",
+    "slug": "capchat",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.capchat.app",
+      "versionCode": 1,
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_MEDIA_PROJECTION",
+        "POST_NOTIFICATIONS",
+        "INTERNET"
+      ]
+    },
+    "plugins": [
+      "@config-plugins/react-native-webrtc"
+    ]
+  }
+}
